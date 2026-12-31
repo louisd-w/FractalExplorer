@@ -1,6 +1,6 @@
 # FractalExplorer
 
-**Note: this project was discontinued in favour of [Orbit3D](https://louisdw.itch.io/orbit3d)**
+**Note: this A-Level project was discontinued in favour of [Orbit3D](https://louisdw.itch.io/orbit3d)**
 
 The problem my project will solve is the gap in truly interactive, high-quality fractal visualisers. It will be a useful educational tool for teaching students about fractals in the complex plane in a visual, interactive way.
 
